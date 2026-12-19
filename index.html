@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رع لزيوت السيارات</title>
+<meta name="claude:search" content="متجر عربي لبيع زيوت تشحيم السيارات وحجز خدمة تغيير الزيت بطابع فرعوني أسود وذهبي وبنفسجي. يمكن اختيار الزيت المناسب حسب ماركة وموديل وسنة السيارة، وإضافة المنتجات للسلة، وحجز موعد، وحساب موعد تغيير الزيت القادم. يشبه متاجر قطع الغيار والزيوت الإلكترونية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#07060b;--bk2:#110e1a;--gold:#d4af37;--gold2:#f1d27a;--pu:#6d28d9;--pu2:#a78bfa;--ink:#f3ecd8;--mut:#a79fb5;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bk);color:var(--ink);font:400 16px/1.7 Cairo,Tahoma,sans-serif}
+h1,h2,h3,.logo{font-family:"Reem Kufi",Cairo,sans-serif;color:var(--gold2);margin:0;line-height:1.3}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bk2);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bk2);border-bottom:1px solid var(--gold);display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:700;margin-inline-end:auto}
+.logo b{color:var(--gold);font-size:1.8rem}
+nav{display:flex;gap:14px;font-size:.95rem}
+nav a:hover{color:var(--gold2)}
+.btn{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1203;border:0;padding:9px 18px;border-radius:4px;font-weight:700;cursor:pointer}
+.btn.pu{background:linear-gradient(135deg,var(--pu),var(--pu2));color:#fff}
+.btn.ln{background:none;border:1px solid var(--gold);color:var(--gold2)}
+.btn:hover{filter:brightness(1.12);box-shadow:0 0 14px #d4af3766}
+#q{background:#000;border:1px solid #4b3d78;border-radius:4px;padding:7px 12px;width:160px}
+.step{height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 28px),repeating-linear-gradient(90deg,transparent 0 14px,var(--gold) 14px 28px);background-size:100% 7px;background-position:0 0,0 7px;background-repeat:no-repeat;opacity:.7}
+section{padding:48px 16px;max-width:1100px;margin:auto}
+section>h2{font-size:1.8rem;margin-bottom:20px;border-inline-start:5px solid var(--pu);padding-inline-start:12px}
+.hero{background:radial-gradient(circle at 80% 20%,#3b1a7a 0,transparent 55%),var(--bk);max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding:56px max(16px,calc(50% - 550px))}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem)}
+.hero p{color:var(--mut);max-width:46ch}
+.ph{background:repeating-linear-gradient(45deg,#15111f 0 10px,#1b1629 10px 20px);border:2px dashed var(--gold);border-radius:6px;display:grid;place-items:center;text-align:center;color:var(--gold2);font-size:.85rem;padding:8px;min-height:90px}
+.hero .ph{aspect-ratio:16/10;position:relative}
+.hero .ph::before{content:"☥";position:absolute;font-size:9rem;color:#d4af3722}
+.panel{background:var(--bk2);border:1px solid #3a2f5c;border-top:3px solid var(--gold);padding:20px;border-radius:6px}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+select,input:not(#q),.fl select{background:#000;border:1px solid #4b3d78;border-radius:4px;padding:9px;width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:none;border:1px solid var(--pu2);border-radius:20px;padding:5px 16px;cursor:pointer}
+.chip.on{background:var(--pu);border-color:var(--pu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:var(--bk2);border:1px solid #3a2f5c;border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:6px;position:relative;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--gold);box-shadow:0 0 16px #d4af3733}
+.card .ph{aspect-ratio:1}
+.card small{color:var(--mut)}
+.tag{background:var(--pu);color:#fff;border-radius:3px;padding:0 8px;font-size:.78rem;width:fit-content}
+.pr{color:var(--gold2);font-weight:700;font-size:1.15rem}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:auto}
+.fav{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--mut)}
+.fav.on{color:#e879a8}
+#res{margin-top:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form{display:grid;gap:10px}
+.hp{position:absolute;inset-inline-start:-9999px;height:0;overflow:hidden}
+#cart{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(360px,100%);background:var(--bk2);border-inline-start:2px solid var(--gold);z-index:50;transform:translateX(100%);transition:transform .25s;padding:18px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+html[dir=rtl] #cart{transform:translateX(-100%)}
+#cart.open{transform:none!important}
+.ci{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #3a2f5c;padding:6px 0}
+.ov{position:fixed;inset:0;background:#000b;z-index:60;display:none;place-items:center}
+.ov.show{display:grid}
+.ov .panel{max-width:340px;text-align:center}
+.gl{display:flex;gap:10px;justify-content:center;margin:14px 0}
+.gl button{font-size:2rem;width:58px;height:58px;background:#000;border:1px solid var(--gold);border-radius:6px;cursor:pointer;color:var(--gold2)}
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));inset-inline-start:50%;transform:translateX(-50%);background:var(--pu);color:#fff;padding:10px 18px;border-radius:6px;z-index:80;display:none;max-width:90%}
+.wa{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));inset-inline-start:16px;background:#25d366;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:700;z-index:40;box-shadow:0 4px 14px #0008}
+footer{background:var(--bk2);border-top:1px solid var(--gold);text-align:center;padding:28px 16px;color:var(--mut)}
+#mb{display:none;gap:10px}#mb.on{display:grid}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}nav{display:none}#q{width:110px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <a class="logo" href="#top"><b>☥</b> <span data-i="brand"></span></a>
+ <nav><a href="#finder" data-i="n1"></a><a href="#shop" data-i="n2"></a><a href="#book" data-i="n3"></a><a href="#calc" data-i="n4"></a></nav>
+ <input id="q" type="search" data-ph="search" aria-label="search">
+ <button class="btn ln" id="lg">EN</button>
+ <button class="btn pu" id="cb">🛒 <span id="cn">0</span></button>
+</header>
+
+<section class="hero" id="top">
+ <div>
+  <h1 data-i="h1"></h1>
+  <p data-i="h2"></p>
+  <a class="btn" href="#finder" data-i="cta"></a>
+ </div>
+ <!-- ضع الصورة الرئيسية هنا: استبدل div.ph بوسم img src="hero.jpg" -->
+ <div class="ph" data-i="phHero"></div>
+</section>
+<div class="step"></div>
+
+<section id="finder">
+ <h2 data-i="fTitle"></h2>
+ <div class="panel">
+  <div class="fl">
+   <select id="fb"></select><select id="fm"></select><select id="fy"></select><select id="fe"></select>
+   <button class="btn" id="ff" data-i="find"></button>
+  </div>
+  <div id="res"></div>
+ </div>
+</section>
+
+<section id="shop">
+ <h2 data-i="pTitle"></h2>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="pg"></div>
+</section>
+<div class="step"></div>
+
+<section id="book">
+ <div class="two">
+  <div>
+   <h2 data-i="bTitle"></h2>
+   <form id="bf" class="panel">
+    <input name="n" required data-ph="name">
+    <input name="t" type="tel" required data-ph="phone">
+    <select name="br"><option>القاهرة - مدينة نصر</option><option>الجيزة - الدقي</option><option>الإسكندرية - سموحة</option></select>
+    <input name="d" type="date" required>
+    <select name="tm"><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option></select>
+    <select name="sv" id="sv"><option data-i="s1"></option><option data-i="s2"></option><option data-i="s3"></option><option data-i="s4"></option><option data-i="s5"></option><option data-i="s6"></option><option data-i="s7"></option></select>
+    <div id="mb"><input name="a" data-ph="addr"><button type="button" class="btn ln" id="loc" data-i="loc"></button><small style="color:var(--mut)" data-i="mh"></small><a id="ml" target="_blank" rel="noopener" style="display:none;color:var(--gold2)" data-i="chk"></a><input id="km" name="km" type="number" min="0" step="0.1" readonly data-ph="km"><input type="hidden" name="lat" id="lat"><input type="hidden" name="lng" id="lng"><b id="mp" style="color:var(--gold2)"></b></div>
+    <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+    <button class="btn pu" data-i="bBtn"></button>
+   </form>
+  </div>
+  <div id="calc">
+   <h2 data-i="cTitle"></h2>
+   <div class="panel" style="display:grid;gap:10px">
+    <input id="k1" type="number" min="0" data-ph="k1">
+    <input id="k2" type="number" min="0" data-ph="k2">
+    <select id="k3"><option value="5000">5,000</option><option value="7500">7,500</option><option value="10000" selected>10,000</option></select>
+    <button class="btn" id="kb" data-i="cBtn"></button>
+    <b id="kr" style="color:var(--gold2)"></b>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="logo" style="margin-bottom:8px"><b>☥</b> <span data-i="brand"></span></div>
+ <p data-i="foot"></p>
+ <p>📞 0100 425 2748</p>
+</footer>
+<a class="wa" href="https://wa.me/201004252748" aria-label="WhatsApp">WA</a>
+
+<aside id="cart" aria-label="cart">
+ <h3 data-i="cart"></h3>
+ <div id="ci"></div>
+ <input id="cp" data-ph="coupon">
+ <select id="pm"><option data-i="cod"></option><option data-i="card"></option></select>
+ <b id="ct" style="color:var(--gold2)"></b>
+ <button class="btn" id="co" data-i="co"></button>
+ <button class="btn ln" id="cx" data-i="close"></button>
+</aside>
+
+<div class="ov" id="ov"><div class="panel">
+ <h3 data-i="chT"></h3><p data-i="chP"></p>
+ <div class="gl" id="gl"></div>
+</div></div>
+<div id="toast" role="status"></div>
+
+<script>
+// ===== إعدادات يمكنك تغييرها =====
+// مفاتيح التحقق (Cloudflare Turnstile): ضع Site Key هنا ثم اربط verify() بالخدمة، وSecret Key يوضع في السيرفر فقط.
+const TURNSTILE_SITE_KEY="";
+const COUPON={code:"RA10",pct:10}; // كود الخصم
+// ===== النصوص (عربي / English) =====
+const T={ar:{brand:"رع للزيوت",n1:"اختر زيتك",n2:"المنتجات",n3:"احجز خدمة",n4:"موعد التغيير",search:"ابحث عن زيت",h1:"زيت أصلي لمحرك يعيش أطول",h2:"زيوت محركات وفتيس وفلاتر أصلية مع ضمان الأصالة، وخدمة تغيير زيت في فروعنا.",cta:"اختر زيت سيارتك",phHero:"[صورة رئيسية عريضة 16:10]",fTitle:"ما الزيت المناسب لسيارتك؟",brand_:"الماركة",model_:"الموديل",year_:"سنة الصنع",eng_:"المحرك",petrol:"بنزين",diesel:"ديزل",find:"اعرض الزيوت",pTitle:"المنتجات",all:"الكل",engine:"زيوت محركات",gear:"زيوت فتيس",brake:"فرامل",filter:"فلاتر",add:"أضف للسلة",bTitle:"احجز تغيير الزيت",name:"الاسم",phone:"رقم الهاتف",s1:"تغيير زيت وفلتر",s2:"فحص شامل",s3:"تغيير زيت فتيس",s5:"تشحيم شاسيه ومفصلات",s6:"غسيل محرك",s7:"تغيير زيت فرامل",moto:"موتوسيكل",agri:"آلات زراعية",ind:"مصانع وآلات",grease:"شحوم",oadd:"إضافات الزيت",fadd:"إضافات الوقود",s4:"تغيير زيت متنقل (يصلك في مكانك)",addr:"العنوان أو موقعك بالتفصيل",km:"المسافة التقريبية من فرعنا (كم)",loc:"📍 حدد موقعي",mh:"اضغط «حدد موقعي» وهو نقطة اللقاء مع السائق، وسيصله موقعك على واتساب",chk:"راجع موقعك على الخريطة",locerr:"تعذر تحديد موقعك، اكتب المسافة التقريبية بالكيلومتر",pick:"حدد موقعك أو اكتب المسافة أولاً",mp:"سعر الخدمة بدون الزيت: ",bBtn:"تأكيد الحجز",cTitle:"متى أغيّر الزيت؟",k1:"قراءة العداد الحالية (كم)",k2:"قراءة آخر تغيير (كم)",cBtn:"احسب",cart:"سلة المشتريات",coupon:"كود الخصم",cod:"الدفع عند الاستلام",card:"الدفع بالبطاقة",total:"الإجمالي",co:"إتمام الشراء",close:"إغلاق",chT:"تحقق سريع",chP:"اختر رمز عنخ ☥ لتأكيد أنك شخص حقيقي",cur:"ج.م",empty:"السلة فارغة",none:"لا توجد نتائج",rec:"اللزوجة المناسبة:",ok:"تم تأكيد الطلب رقم ",bok:"تم تأكيد حجزك يا ",slow:"من فضلك أعد المحاولة بعد لحظات",lim:"محاولات كثيرة، انتظر دقيقة",bad:"رمز غير صحيح، حاول مرة أخرى",nx:"موعد التغيير القادم عند ",left:" كم، متبقي ",kmu:" كم",foot:"زيوت أصلية · ضمان الأصالة بكود تحقق على كل عبوة"},
+en:{brand:"Ra Oils",n1:"Find oil",n2:"Shop",n3:"Book",n4:"Next change",search:"Search oil",h1:"Genuine oil for an engine that lasts",h2:"Genuine engine, gear oils and filters with authenticity guarantee, plus oil change service at our branches.",cta:"Find your oil",phHero:"[Wide hero image 16:10]",fTitle:"Which oil fits your car?",brand_:"Brand",model_:"Model",year_:"Year",eng_:"Engine",petrol:"Petrol",diesel:"Diesel",find:"Show oils",pTitle:"Products",all:"All",engine:"Engine oil",gear:"Gear oil",brake:"Brake",filter:"Filters",add:"Add to cart",bTitle:"Book an oil change",name:"Name",phone:"Phone",s1:"Oil and filter change",s2:"Full check-up",s3:"Gear oil change",s5:"Chassis and joints greasing",s6:"Engine flush",s7:"Brake fluid change",moto:"Motorcycle",agri:"Agricultural",ind:"Industrial",grease:"Grease",oadd:"Oil additives",fadd:"Fuel additives",s4:"Mobile oil change (we come to you)",addr:"Your address or location",km:"Approx. distance from our branch (km)",loc:"📍 Use my location",mh:"Tap Use my location to set the meeting point; the driver gets it on WhatsApp",chk:"Check your location on the map",locerr:"Could not get your location, enter the approximate km",pick:"Share your location or enter the distance first",mp:"Service price excluding oil: ",bBtn:"Confirm booking",cTitle:"When to change oil?",k1:"Current odometer (km)",k2:"Odometer at last change (km)",cBtn:"Calculate",cart:"Cart",coupon:"Coupon code",cod:"Cash on delivery",card:"Pay by card",total:"Total",co:"Checkout",close:"Close",chT:"Quick check",chP:"Pick the ankh ☥ to confirm you are human",cur:"EGP",empty:"Your cart is empty",none:"No results",rec:"Recommended viscosity:",ok:"Order confirmed #",bok:"Booking confirmed, ",slow:"Please try again in a moment",lim:"Too many attempts, wait a minute",bad:"Wrong symbol, try again",nx:"Next change at ",left:" km, remaining ",kmu:" km",foot:"Genuine oils · authenticity code on every bottle"}};
+// ===== البيانات التجريبية: غيّر الأسماء والأسعار والصور من هنا =====
+// f: p=بنزين d=ديزل b=الاثنان | img: ضع رابط صورة المنتج بدل ""
+const P=[
+{id:1,c:"engine",b:"Shell",v:"5W-30",s:"4L",p:850,f:"b",sp:"API SP / ACEA C3",n:{ar:"هيليكس ألترا",en:"Helix Ultra"},img:""},
+{id:2,c:"engine",b:"Mobil 1",v:"0W-20",s:"4L",p:1150,f:"p",sp:"API SP",n:{ar:"موبيل 1 فل سينثتيك",en:"Mobil 1 Full Synthetic"},img:""},
+{id:3,c:"engine",b:"Castrol",v:"10W-40",s:"4L",p:620,f:"p",sp:"API SN",n:{ar:"ماجناتك",en:"Magnatec"},img:""},
+{id:4,c:"engine",b:"Total",v:"5W-40",s:"4L",p:780,f:"b",sp:"ACEA A3/B4",n:{ar:"كوارتز 9000",en:"Quartz 9000"},img:""},
+{id:5,c:"engine",b:"Mobil",v:"15W-40",s:"5L",p:740,f:"d",sp:"API CI-4",n:{ar:"دلفاك ديزل",en:"Delvac Diesel"},img:""},
+{id:6,c:"gear",b:"Castrol",v:"ATF",s:"1L",p:210,f:"b",sp:"Dexron VI",n:{ar:"زيت فتيس أوتوماتيك",en:"Automatic gear oil"},img:""},
+{id:7,c:"brake",b:"Bosch",v:"DOT4",s:"0.5L",p:95,f:"b",sp:"DOT 4",n:{ar:"زيت فرامل",en:"Brake fluid"},img:""},
+{id:8,c:"filter",b:"Mann",v:"—",s:"1",p:140,f:"b",sp:"OEM",n:{ar:"فلتر زيت",en:"Oil filter"},img:""}];
+// باقي أقسام السوق (أسعار تجريبية عدّلها): [القسم, اللزوجة/الكود, السعة, السعر, المحرك, المواصفة, الاسم عربي, الاسم إنجليزي, الشكل, نوع الفلتر]
+[["moto","20W-50","1L",160,"p","API SL · JASO MA2","زيت موتوسيكل 4 زمانات","Motorcycle oil 4T"],
+["moto","2T","0.5L",70,"p","JASO FD","زيت موتوسيكل 2 زمان","Motorcycle oil 2T"],
+["moto","10W-30","0.8L",150,"p","JASO MB","زيت سكوتر أوتوماتيك","Scooter oil"],
+["moto","10W","0.5L",120,"p","SAE 10W","زيت مساعدين موتوسيكل","Fork oil"],
+["agri","UTTO","20L",3400,"b","هيدروليك وفتيس","زيت جرارات هيدروليك وفتيس","Tractor hydraulic and gear oil","pail"],
+["agri","15W-40","18L",2900,"d","API CI-4","زيت محركات جرارات وحصادات","Tractor and harvester engine oil","pail"],
+["agri","10W-30","20L",3600,"b","STOU","زيت جرارات متعدد الأغراض","Multi-purpose tractor oil","pail"],
+["ind","ISO 46","20L",2600,"b","HLP","زيت هيدروليك صناعي","Industrial hydraulic oil","pail"],
+["ind","ISO 220","20L",3100,"b","CLP EP","زيت تروس صناعي","Industrial gear oil","pail"],
+["ind","ISO 68","20L",2900,"b","كمبروسر","زيت كمبروسر","Compressor oil","pail"],
+["grease","EP2","1kg",120,"b","NLGI 2 ليثيوم","شحم ليثيوم متعدد الأغراض","Lithium multi-purpose grease","jar"],
+["grease","EP2+","0.4kg",95,"b","حرارة عالية","شحم رولمان بلي عالي الحرارة","High-temp bearing grease","jar"],
+["filter","AIR","1",160,"b","هواء","فلتر هواء","Air filter","","air"],
+["filter","FUEL","1",150,"b","وقود","فلتر وقود","Fuel filter"],
+["filter","CABIN","1",130,"b","تكييف","فلتر مكيف","Cabin filter","","cabin"],
+["oadd","FLUSH","0.35L",180,"b","قبل تغيير الزيت","غسيل محرك","Engine flush"],
+["oadd","STAB","0.3L",220,"b","تثبيت اللزوجة","مثبّت لزوجة الزيت","Oil stabilizer"],
+["oadd","ANTI","0.3L",250,"b","تقليل الاحتكاك","مقلل احتكاك للمحرك","Anti-friction additive"],
+["oadd","LEAK","0.3L",160,"b","وقف التسريب","مانع تسريب زيت","Oil stop leak"],
+["fadd","INJ","0.3L",150,"p","منظف بخاخات","منظف بخاخات بنزين","Petrol injector cleaner"],
+["fadd","OCT+","0.3L",170,"p","رفع الأوكتين","رافع أوكتين بنزين","Octane booster"],
+["fadd","CET+","0.3L",160,"d","منظف وسيتان","منظف ورافع سيتان ديزل","Diesel cleaner and cetane booster"],
+["fadd","GEL","0.3L",140,"d","ضد التجمد","مانع تجمد ديزل","Diesel anti-gel"]]
+.forEach((a,i)=>P.push({id:9+i,c:a[0],b:"",v:a[1],s:a[2],p:a[3],f:a[4],sp:a[5],n:{ar:a[6],en:a[7]},img:"",sh:a[8],k:a[9]}));
+const CARS={Toyota:["Corolla","Camry"],Hyundai:["Elantra","Tucson"],Nissan:["Sunny","Qashqai"],Kia:["Sportage","Cerato"]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let L="ar",cart={},fav=new Set(),cat="all",txt="",tries=[],t0=Date.now();
+const t=k=>T[L][k];
+const money=n=>n.toLocaleString(L==="ar"?"ar-EG":"en-US")+" "+t("cur");
+function toast(m){const e=$("#toast");e.textContent=m;e.style.display="block";clearTimeout(e._t);e._t=setTimeout(()=>e.style.display="none",3200)}
+function opts(sel,ph,arr){sel.innerHTML=`<option value="">${ph}</option>`+arr.map(a=>`<option>${a}</option>`).join("")}
+function i18n(){
+ document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+ $$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+ $$("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
+ $("#lg").textContent=L==="ar"?"EN":"ع";
+ opts($("#fb"),t("brand_"),Object.keys(CARS));opts($("#fm"),t("model_"),[]);
+ opts($("#fy"),t("year_"),Array.from({length:17},(_,i)=>2026-i));
+ $("#fe").innerHTML=`<option value="p">${t("petrol")}</option><option value="d">${t("diesel")}</option>`;
+ $("#chips").innerHTML=["all","engine","moto","gear","brake","agri","ind","grease","filter","oadd","fadd"].map(c=>`<button class="chip ${c===cat?"on":""}" data-c="${c}">${t(c)}</button>`).join("");
+ shop();drawCart();updMob();$("#res").innerHTML="";
+}
+// رسم عبوة لكل نوع زيت. لو عندك صور حقيقية ضع مسارها في الخانة img بقائمة المنتجات (مثال: img:"photos/shell.jpg") وتحل محل الرسم
+function bottle(p){
+ const C={engine:["#d4af37","#f1d27a"],moto:["#c026d3","#f0abfc"],gear:["#6d28d9","#a78bfa"],brake:["#b4233a","#e879a8"],agri:["#3f8f3a","#9be28f"],ind:["#3b6ea5","#9cc3ee"],grease:["#b8860b","#f1d27a"],filter:["#8a8296","#cfc8da"],oadd:["#0f9d8a","#7de3d3"],fadd:["#d9480f","#ffa97a"]}[p.c];
+ const sh=p.sh||(p.c==="filter"?(p.k?"panel":"cyl"):"bot");
+ const body={
+  bot:`<path d="M44 20h32v14l14 14v78a8 8 0 0 1-8 8H38a8 8 0 0 1-8-8V48l14-14z" fill="${C[0]}"/><rect x="46" y="10" width="28" height="12" rx="3" fill="#2a2240"/><path d="M90 60h10a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H90" fill="none" stroke="${C[0]}" stroke-width="6"/>`,
+  cyl:`<rect x="30" y="50" width="60" height="85" rx="8" fill="${C[0]}"/><rect x="38" y="42" width="44" height="10" rx="3" fill="#2a2240"/><rect x="26" y="128" width="68" height="10" rx="3" fill="#2a2240"/>`,
+  panel:`<rect x="22" y="40" width="76" height="96" rx="4" fill="${C[0]}"/>`+[0,1,2,3,4,5].map(i=>`<path d="M${30+i*12} 44v88" stroke="#0c0912" stroke-opacity=".35" stroke-width="3"/>`).join(""),
+  pail:`<path d="M26 40h68l-6 96H32z" fill="${C[0]}"/><rect x="22" y="34" width="76" height="10" rx="3" fill="#2a2240"/><path d="M30 38q30-34 60 0" fill="none" stroke="#8a8296" stroke-width="3"/>`,
+  jar:`<rect x="24" y="56" width="72" height="76" rx="8" fill="${C[0]}"/><rect x="20" y="44" width="80" height="16" rx="4" fill="#2a2240"/>`}[sh];
+ return `<svg viewBox="0 0 120 150" role="img" aria-label="${p.n[L]}" style="width:100%;aspect-ratio:1;background:radial-gradient(circle at 50% 40%,#2a1850,#0c0912);border-radius:4px">${body}<rect x="36" y="64" width="48" height="52" rx="4" fill="#0c0912" stroke="${C[1]}"/><text x="60" y="82" text-anchor="middle" font-size="9" fill="${C[1]}">☥</text><text x="60" y="97" text-anchor="middle" font-size="${p.v.length>5?9:12}" font-weight="700" fill="#fff" font-family="Reem Kufi,Cairo,sans-serif">${p.v}</text><text x="60" y="109" text-anchor="middle" font-size="7" fill="${C[1]}">${p.s}</text></svg>`}
+function card(p){
+ const im=p.img?`<img src="${p.img}" alt="" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px" loading="lazy">`:bottle(p);
+ return `<div class="card">${im}<span class="tag">${p.v} · ${p.s}</span><b>${p.n[L]}</b><small>${p.b?p.b+" · ":""}${p.sp}</small>
+ <div class="row"><span class="pr">${money(p.p)}</span><button class="fav ${fav.has(p.id)?"on":""}" data-f="${p.id}" aria-label="fav">♥</button></div>
+ <button class="btn" data-a="${p.id}">${t("add")}</button></div>`}
+function shop(){
+ const l=P.filter(p=>(cat==="all"||p.c===cat)&&(p.n.ar+p.n.en+p.b).toLowerCase().includes(txt));
+ $("#pg").innerHTML=l.map(card).join("")||`<p>${t("none")}</p>`}
+function drawCart(){
+ const ids=Object.keys(cart);let s=0;
+ $("#ci").innerHTML=ids.map(i=>{const p=P.find(x=>x.id==i),q=cart[i];s+=p.p*q;return `<div class="ci"><span>${p.n[L]} × ${q}</span><span>${money(p.p*q)} <button class="fav" data-r="${i}" aria-label="remove">✕</button></span></div>`}).join("")||`<p>${t("empty")}</p>`;
+ if($("#cp").value.trim().toUpperCase()===COUPON.code)s*=1-COUPON.pct/100;
+ $("#ct").textContent=t("total")+": "+money(Math.round(s));
+ $("#cn").textContent=ids.reduce((a,i)=>a+cart[i],0)}
+// ===== التحقق من أن الزائر إنسان =====
+// طبقات: حقل مخفي + حد للمحاولات + تحدٍ بسيط. للإنتاج استبدله بـ Cloudflare Turnstile (انظر TURNSTILE_SITE_KEY).
+function verify(form,done){
+ if(form&&form.website.value)return;
+ const n=Date.now();tries=tries.filter(x=>n-x<60000);
+ if(tries.length>=5)return toast(t("lim"));
+ if(n-t0<2500)return toast(t("slow"));
+ tries.push(n);
+ const g=["☥","☀","☾","✦"].sort(()=>Math.random()-.5);
+ $("#gl").innerHTML=g.map(x=>`<button type="button">${x}</button>`).join("");
+ $("#ov").classList.add("show");
+ $$("#gl button").forEach(b=>b.onclick=()=>{
+  if(b.textContent==="☥"){$("#ov").classList.remove("show");done()}else toast(t("bad"))})}
+// ===== الأحداث =====
+$("#lg").onclick=()=>{L=L==="ar"?"en":"ar";i18n()};
+$("#q").oninput=e=>{txt=e.target.value.toLowerCase();shop()};
+$("#chips").onclick=e=>{if(e.target.dataset.c){cat=e.target.dataset.c;i18n()}};
+$("#pg").onclick=e=>{const a=e.target.dataset.a,f=e.target.dataset.f;
+ if(a){cart[a]=(cart[a]||0)+1;drawCart();toast("✓ "+P.find(p=>p.id==a).n[L])}
+ if(f){fav.has(+f)?fav.delete(+f):fav.add(+f);e.target.classList.toggle("on")}};
+$("#ci").onclick=e=>{if(e.target.dataset.r){delete cart[e.target.dataset.r];drawCart()}};
+$("#cp").oninput=drawCart;
+$("#cb").onclick=()=>$("#cart").classList.add("open");
+$("#cx").onclick=()=>$("#cart").classList.remove("open");
+$("#co").onclick=()=>{if(!Object.keys(cart).length)return toast(t("empty"));
+ verify(null,()=>{const no=Math.floor(Math.random()*90000+10000);cart={};drawCart();$("#cart").classList.remove("open");toast(t("ok")+no)})};
+$("#fb").onchange=e=>opts($("#fm"),t("model_"),CARS[e.target.value]||[]);
+$("#ff").onclick=()=>{
+ const y=+$("#fy").value,e=$("#fe").value;if(!$("#fm").value||!y)return;
+ const v=e==="d"?(y>=2016?"5W-30":"15W-40"):(y>=2020?"0W-20":y>=2016?"5W-30":"10W-40");
+ const l=P.filter(p=>p.c==="engine"&&(p.f==="b"||p.f===e)&&(p.v===v||(v==="5W-30"&&p.v==="5W-40")));
+ $("#res").innerHTML=`<p>${t("rec")} <b style="color:var(--gold2)">${v}</b></p><div class="grid">${l.map(card).join("")||t("none")}</div>`};
+$("#res").onclick=e=>$("#pg").onclick(e);
+$("#bf").onsubmit=e=>{e.preventDefault();const f=e.target;if(isMob()&&!$("#km").value)return toast(t("pick"));verify(f,()=>{const mob=isMob(),la=$("#lat").value,msg=mob?encodeURIComponent("حجز تغيير زيت متنقل\nالاسم: "+f.n.value+"\nالهاتف: "+f.t.value+"\nالعنوان: "+f.a.value+(la?"\nالموقع: https://www.google.com/maps?q="+la+","+$("#lng").value:"")+"\nالمسافة: "+$("#km").value+" كم\nسعر الخدمة: "+mobPrice()+" ج.م"):"";
+  toast(t("bok")+f.n.value+(mob?" · "+money(mobPrice()):""));if(mob)window.open("https://wa.me/201004252748?text="+msg,"_blank");f.reset();$("#ml").style.display="none";updMob()})};
+$("#kb").onclick=()=>{const a=+$("#k1").value,b=+$("#k2").value,i=+$("#k3").value;if(!a&&!b)return;
+ const nx=b+i;$("#kr").textContent=t("nx")+nx.toLocaleString()+t("left")+Math.max(0,nx-a).toLocaleString()+t("kmu")};
+// الخدمة المتنقلة (موتوسيكل يصلك بالزيت والعدة): السعر الأساسي، الكيلومترات المشمولة، وسعر الكيلومتر الزائد
+// الخدمة المتنقلة: السعر الأساسي، الكيلومترات المشمولة، سعر الكيلومتر الزائد
+const MOBILE={base:150,freeKm:20,perKm:20};
+// إحداثيات فرعك (خط العرض، خط الطول): غيّرها لمكان الفرع الحقيقي. الحالي وسط القاهرة تجريبياً.
+const BRANCH={lat:30.0444,lng:31.2357};
+// نسبة تعويض لأن المسافة بالخط المستقيم أقل من مسافة الطريق (0.2 = 20%)
+const ROAD_FACTOR=1.2;
+const mobPrice=()=>MOBILE.base+Math.ceil(Math.max(0,(+$("#km").value||0)-MOBILE.freeKm))*MOBILE.perKm;
+const isMob=()=>$("#sv").selectedIndex===3;
+function updMob(){const m=isMob();$("#mb").classList.toggle("on",m);$("#km").required=m;$("#mb input[name=a]").required=m;$("#mp").textContent=t("mp")+money(mobPrice())}
+// تحديد الموقع من الموبايل ثم حساب المسافة (الخريطة الخارجية لا تعمل داخل الصفحة المنشورة، فنستخدم رابط جوجل مابس)
+function dist(a,b,c,d){const r=x=>x*Math.PI/180,h=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 12742*Math.asin(Math.sqrt(h))}
+function setPt(lat,lng){
+ $("#lat").value=lat.toFixed(6);$("#lng").value=lng.toFixed(6);
+ $("#km").readOnly=true;$("#km").value=(dist(BRANCH.lat,BRANCH.lng,lat,lng)*ROAD_FACTOR).toFixed(1);
+ const l=$("#ml");l.href="https://www.google.com/maps?q="+lat+","+lng;l.style.display="inline";
+ $("#mp").textContent=t("mp")+money(mobPrice())}
+$("#loc").onclick=()=>{
+ const fail=()=>{$("#km").readOnly=false;toast(t("locerr"))};
+ if(!navigator.geolocation)return fail();
+ navigator.geolocation.getCurrentPosition(p=>setPt(p.coords.latitude,p.coords.longitude),fail,{enableHighAccuracy:true,timeout:10000})};
+$("#km").oninput=updMob;
+$("#sv").onchange=updMob;
+i18n();
+</script>
+</body>
+</html>
